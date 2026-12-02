@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂云界线(YunJieXian)**
 >
-> [访问官网](https://eoht.net/serve/airport/yunjiexian) · [查看套餐与优惠码](https://eoht.net/serve/airport/yunjiexian#yunjiexian-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/yunjiexian#yunjiexian-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/yunjiexian" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/yunjiexian#yunjiexian-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/yunjiexian#yunjiexian-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：轻云·基础版 ¥25/月、150GB/月；年付小包 ¥96/年、60GB/月，需一次支付全年费用。
 > - **服务方式**：支持通用订阅，另有 80GB、200GB 一次性不限时流量包；套餐标注不限设备、不限速，实际表现需结合本地网络。
